@@ -1,0 +1,21 @@
+/** Firestore collection names (see docs/DATABASE_SCHEMA.md). */
+export const C = {
+  users: 'users',
+  usernames: 'usernames',
+  vehicles: 'vehicles',
+  vehicleCatalog: 'vehicle_catalog',
+  maintenanceCategories: 'maintenance_categories',
+  maintenanceRecords: 'maintenance_records',
+  maintenancePlans: 'maintenance_plans',
+  mileageHistory: 'mileage_history',
+  posts: 'issue_posts',
+  replies: 'issue_replies',
+  tags: 'issue_tags',
+  reactions: 'post_reactions',
+  savedPosts: 'saved_posts',
+  notifications: 'notifications',
+  notificationPreferences: 'notification_preferences',
+  reports: 'reports',
+  moderationActions: 'moderation_actions',
+  deviceTokens: 'device_tokens',
+} as const;

@@ -1,0 +1,11 @@
+rules_version = '2';
+
+// Uploads go through the API (type sniffing, size limits, ownership). Clients cannot write.
+// Reads use unguessable download tokens issued by the API.
+service firebase.storage {
+  match /b/{bucket}/o {
+    match /{allPaths=**} {
+      allow read, write: if false;
+    }
+  }
+}

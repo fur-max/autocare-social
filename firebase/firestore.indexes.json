@@ -1,0 +1,30 @@
+{
+  "indexes": [
+    { "collectionGroup": "vehicles", "queryScope": "COLLECTION", "fields": [ { "fieldPath": "ownerId", "order": "ASCENDING" }, { "fieldPath": "createdAt", "order": "ASCENDING" } ] },
+    { "collectionGroup": "maintenance_records", "queryScope": "COLLECTION", "fields": [ { "fieldPath": "ownerId", "order": "ASCENDING" }, { "fieldPath": "date", "order": "DESCENDING" } ] },
+    { "collectionGroup": "maintenance_records", "queryScope": "COLLECTION", "fields": [ { "fieldPath": "ownerId", "order": "ASCENDING" }, { "fieldPath": "vehicleId", "order": "ASCENDING" }, { "fieldPath": "date", "order": "DESCENDING" } ] },
+    { "collectionGroup": "maintenance_records", "queryScope": "COLLECTION", "fields": [ { "fieldPath": "ownerId", "order": "ASCENDING" }, { "fieldPath": "categoryId", "order": "ASCENDING" }, { "fieldPath": "date", "order": "DESCENDING" } ] },
+    { "collectionGroup": "maintenance_records", "queryScope": "COLLECTION", "fields": [ { "fieldPath": "ownerId", "order": "ASCENDING" }, { "fieldPath": "vehicleId", "order": "ASCENDING" }, { "fieldPath": "categoryId", "order": "ASCENDING" }, { "fieldPath": "date", "order": "DESCENDING" } ] },
+    { "collectionGroup": "mileage_history", "queryScope": "COLLECTION", "fields": [ { "fieldPath": "ownerId", "order": "ASCENDING" }, { "fieldPath": "vehicleId", "order": "ASCENDING" }, { "fieldPath": "recordedAt", "order": "DESCENDING" } ] },
+    { "collectionGroup": "issue_posts", "queryScope": "COLLECTION", "fields": [ { "fieldPath": "visibility", "order": "ASCENDING" }, { "fieldPath": "createdAt", "order": "DESCENDING" } ] },
+    { "collectionGroup": "issue_posts", "queryScope": "COLLECTION", "fields": [ { "fieldPath": "visibility", "order": "ASCENDING" }, { "fieldPath": "lastActivityAt", "order": "DESCENDING" } ] },
+    { "collectionGroup": "issue_posts", "queryScope": "COLLECTION", "fields": [ { "fieldPath": "visibility", "order": "ASCENDING" }, { "fieldPath": "counts.helpful", "order": "DESCENDING" } ] },
+    { "collectionGroup": "issue_posts", "queryScope": "COLLECTION", "fields": [ { "fieldPath": "visibility", "order": "ASCENDING" }, { "fieldPath": "makeKey", "order": "ASCENDING" }, { "fieldPath": "createdAt", "order": "DESCENDING" } ] },
+    { "collectionGroup": "issue_posts", "queryScope": "COLLECTION", "fields": [ { "fieldPath": "visibility", "order": "ASCENDING" }, { "fieldPath": "makeKey", "order": "ASCENDING" }, { "fieldPath": "modelKey", "order": "ASCENDING" }, { "fieldPath": "createdAt", "order": "DESCENDING" } ] },
+    { "collectionGroup": "issue_posts", "queryScope": "COLLECTION", "fields": [ { "fieldPath": "visibility", "order": "ASCENDING" }, { "fieldPath": "makeKey", "order": "ASCENDING" }, { "fieldPath": "modelKey", "order": "ASCENDING" }, { "fieldPath": "lastActivityAt", "order": "DESCENDING" } ] },
+    { "collectionGroup": "issue_posts", "queryScope": "COLLECTION", "fields": [ { "fieldPath": "visibility", "order": "ASCENDING" }, { "fieldPath": "status", "order": "ASCENDING" }, { "fieldPath": "createdAt", "order": "DESCENDING" } ] },
+    { "collectionGroup": "issue_posts", "queryScope": "COLLECTION", "fields": [ { "fieldPath": "visibility", "order": "ASCENDING" }, { "fieldPath": "symptomCategory", "order": "ASCENDING" }, { "fieldPath": "createdAt", "order": "DESCENDING" } ] },
+    { "collectionGroup": "issue_posts", "queryScope": "COLLECTION", "fields": [ { "fieldPath": "visibility", "order": "ASCENDING" }, { "fieldPath": "tags", "arrayConfig": "CONTAINS" }, { "fieldPath": "createdAt", "order": "DESCENDING" } ] },
+    { "collectionGroup": "issue_posts", "queryScope": "COLLECTION", "fields": [ { "fieldPath": "visibility", "order": "ASCENDING" }, { "fieldPath": "searchTokens", "arrayConfig": "CONTAINS" }, { "fieldPath": "createdAt", "order": "DESCENDING" } ] },
+    { "collectionGroup": "issue_posts", "queryScope": "COLLECTION", "fields": [ { "fieldPath": "authorId", "order": "ASCENDING" }, { "fieldPath": "createdAt", "order": "DESCENDING" } ] },
+    { "collectionGroup": "issue_posts", "queryScope": "COLLECTION", "fields": [ { "fieldPath": "authorId", "order": "ASCENDING" }, { "fieldPath": "visibility", "order": "ASCENDING" }, { "fieldPath": "createdAt", "order": "DESCENDING" } ] },
+    { "collectionGroup": "issue_replies", "queryScope": "COLLECTION", "fields": [ { "fieldPath": "postId", "order": "ASCENDING" }, { "fieldPath": "visibility", "order": "ASCENDING" }, { "fieldPath": "createdAt", "order": "ASCENDING" } ] },
+    { "collectionGroup": "saved_posts", "queryScope": "COLLECTION", "fields": [ { "fieldPath": "userId", "order": "ASCENDING" }, { "fieldPath": "createdAt", "order": "DESCENDING" } ] },
+    { "collectionGroup": "saved_posts", "queryScope": "COLLECTION", "fields": [ { "fieldPath": "postId", "order": "ASCENDING" }, { "fieldPath": "createdAt", "order": "ASCENDING" } ] },
+    { "collectionGroup": "notifications", "queryScope": "COLLECTION", "fields": [ { "fieldPath": "userId", "order": "ASCENDING" }, { "fieldPath": "createdAt", "order": "DESCENDING" } ] },
+    { "collectionGroup": "notifications", "queryScope": "COLLECTION", "fields": [ { "fieldPath": "userId", "order": "ASCENDING" }, { "fieldPath": "read", "order": "ASCENDING" }, { "fieldPath": "createdAt", "order": "DESCENDING" } ] },
+    { "collectionGroup": "reports", "queryScope": "COLLECTION", "fields": [ { "fieldPath": "status", "order": "ASCENDING" }, { "fieldPath": "createdAt", "order": "DESCENDING" } ] },
+    { "collectionGroup": "reports", "queryScope": "COLLECTION", "fields": [ { "fieldPath": "targetType", "order": "ASCENDING" }, { "fieldPath": "targetId", "order": "ASCENDING" }, { "fieldPath": "status", "order": "ASCENDING" } ] }
+  ],
+  "fieldOverrides": []
+}

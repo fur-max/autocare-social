@@ -1,0 +1,33 @@
+# Dependencies & builds
+node_modules/
+dist/
+coverage/
+build/
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+*.iml
+.idea/
+mobile/android/.gradle/
+mobile/android/local.properties
+mobile/android/key.properties
+mobile/ios/Pods/
+
+# Secrets — never commit
+.env
+*.env
+!.env.example
+backend/.env
+service-account*.json
+google-services.json
+GoogleService-Info.plist
+*.jks
+*.keystore
+
+# Runtime data
+backend/uploads/
+firebase-debug.log
+firestore-debug.log
+ui-debug.log
+*.log
+.firebase/
